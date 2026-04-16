@@ -129,7 +129,7 @@ function setupCharCount() {
     });
 }
 
-// =============================================
+
 // TEXT WORKFLOW 
 
 async function enhancePrompt() {
@@ -317,9 +317,9 @@ function resetTextWorkflow() {
     state.lastGeneratedBlob = null;
 }
 
-// =============================================
+
 // IMAGE WORKFLOW
-// =============================================
+
 
 function setupDragDrop() {
     const zone = document.getElementById('uploadZone');
