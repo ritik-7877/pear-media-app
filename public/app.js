@@ -130,8 +130,7 @@ function setupCharCount() {
 }
 
 // =============================================
-// TEXT WORKFLOW
-// =============================================
+// TEXT WORKFLOW 
 
 async function enhancePrompt() {
     const prompt = document.getElementById('userPrompt').value.trim();
